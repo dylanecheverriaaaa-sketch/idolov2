@@ -1,0 +1,8 @@
+/* Estilos globales de IDOLO. Los estilos propios del juego están incluidos en Idolo.jsx. */
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+}
