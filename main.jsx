@@ -1,7 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import Idolo from "./Idolo.jsx";
-import "./style.css";
+import Idolo from "./Ídolo.jsx";
+import "./estilo.css";
 
 createRoot(document.getElementById("root")).render(
   <React.StrictMode>
